@@ -1,32 +1,30 @@
-# AutomateX - Modular Workflow Automation ⚙️
+# WheelEase - Car Rental Platform 🚗🚙
 
-AutomateX is a powerful and modular workflow management tool designed to streamline recurring processes and connect various services through an intuitive architecture.
+WheelEase is a modern, full-stack car rental web application engineered to provide users with a smooth and intuitive vehicle booking experience. From browsing a diverse fleet of cars to managing reservations securely, this platform covers the complete end-to-end workflow.
 
 ---
 
-## 🚀 Features
+## 🚀 Key Features
 
-* **Modular Architecture:** Easily plug in and scale different automation steps and components.
-* **Streamlined Execution:** Efficient processing of background tasks and automated workflows.
-* **Clean Interface:** Designed with a focus on simplicity, responsiveness, and usability.
+* **Advanced Fleet Browsing:** Explore a wide variety of vehicles equipped with detailed specifications, pricing, and availability status.
+* **User Authentication & Authorization:** Secure sign-up, login, and role-based access control.
+* **Interactive Booking System:** Seamless UI workflows allowing users to select dates, choose vehicles, and complete reservations.
+* **RESTful Backend Architecture:** Well-structured API endpoints handling data processing, vehicle inventory, and user bookings.
+* **Responsive Design:** Optimized for seamless performance across desktop, tablet, and mobile devices.
 
 ---
 
 ## 🛠️ Tech Stack
 
-* **Frontend / UI:** Modern web technologies
-* **Backend:** Scalable server architecture
-* **Automation Logic:** Modular script handlers and workflow processors
+* **Frontend:** JavaScript / TypeScript framework, HTML5, Tailwind CSS (`wheel-ease-pro-main`)
+* **Backend:** Node.js, Express.js (`backend`)
+* **Database:** MongoDB
 
 ---
 
-## ⚙️ Getting Started
+## 📁 Project Structure
 
-### Prerequisites
-* Node.js installed on your machine
-
-### Installation & Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/ThakurDivyanshsingh-77/AutomateX---Modular-Workflow.git](https://github.com/ThakurDivyanshsingh-77/AutomateX---Modular-Workflow.git)
+```text
+car-rental/
+├── backend/               # Server-side logic, models, controllers, and routes
+└── wheel-ease-pro-main/   # Client-side user interface and frontend components
